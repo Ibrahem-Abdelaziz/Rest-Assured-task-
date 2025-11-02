@@ -1,4 +1,4 @@
-# API Automation Testing — VOIS Interview Bonus Task
+# API Automation Testing 
 
 ## ⚙️ Installation
 
